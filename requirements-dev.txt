@@ -249,7 +249,7 @@ roman-numerals==4.1.0
     # via sphinx
 s3transfer==0.19.3
     # via boto3
-selenium==4.51.0
+selenium==4.54.0
     # via -r requirements.in
 six==1.17.0
     # via python-dateutil
