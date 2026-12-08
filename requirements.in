@@ -36,7 +36,8 @@ google-genai>=2.33.0
 pydantic>=2.12.5
 
 # ===== WEB AUTOMATION =====
-selenium
+# >=4.52.0 ships Selenium Manager with zip>=9.0.5 (CVE-2026-115905 and related).
+selenium>=4.52.0
 PyVirtualDisplay
 
 # ===== PRODUCTION SERVER =====

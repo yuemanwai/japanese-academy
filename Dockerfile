@@ -30,6 +30,8 @@ RUN --mount=type=cache,target=/var/cache/uv \
     PIP_NO_CACHE_DIR=1 python -m pip install --upgrade 'setuptools>=83.0.0' && \
     python -m pip uninstall -y setuptools 2>/dev/null || true && \
     python -m pip uninstall -y pip 2>/dev/null || true && \
+    rm -f /usr/local/bin/uv /usr/local/bin/uvx && \
+    find /usr/local/lib -name 'selenium-manager.cdx.json' -delete && \
     rm -rf /home/jp/var/cache/pip /home/jp/var/cache/uv /root/.cache/uv 2>/dev/null || true && \
     apk del .build-deps
 
