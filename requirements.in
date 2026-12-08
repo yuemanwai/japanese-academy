@@ -18,12 +18,15 @@ prometheus-flask-exporter
 alembic
 psycopg2-binary
 # Stay on 2.0.x until URI uses postgresql+psycopg2:// or psycopg v3 is adopted.
-sqlalchemy>=2.0.45,<2.1
+# >=2.0.59 patches GHSA-r8f3-r58r-x62g (SQL injection via compiler placeholders).
+sqlalchemy>=2.0.59,<2.1
 
 # ===== AUTHENTICATION & VALIDATION =====
 email-validator
-dnspython
-pyasn1>=0.6.3
+# >=2.9.2 patches GHSA-vvf4-9x63-8xvv (WKS from_text memory/CPU DoS).
+dnspython>=2.9.2
+# >=0.6.5 patches GHSA-mm57-4v3p-rchx, GHSA-2qm8-x737-gmw5, GHSA-9m75-vc3g-4x39, GHSA-fm9c-5rcf-2q5p.
+pyasn1>=0.6.5
 
 # >=2.14.0 addresses recent HS256 / JWK auth-bypass advisories (Trivy/Dependabot).
 PyJWT>=2.14.0

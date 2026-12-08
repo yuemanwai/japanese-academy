@@ -60,7 +60,7 @@ cryptography==50.0.2
     #   google-auth
 distro==1.9.0
     # via google-genai
-dnspython==2.9.0
+dnspython==2.9.2
     # via
     #   -r requirements.in
     #   email-validator
@@ -196,7 +196,7 @@ prometheus-flask-exporter==0.23.2
     # via -r requirements.in
 psycopg2-binary==2.9.13
     # via -r requirements.in
-pyasn1==0.6.4
+pyasn1==0.6.5
     # via
     #   -r requirements.in
     #   pyasn1-modules
@@ -282,7 +282,7 @@ sphinxcontrib-qthelp==2.0.0
     # via sphinx
 sphinxcontrib-serializinghtml==2.0.0
     # via sphinx
-sqlalchemy==2.0.55
+sqlalchemy==2.0.59
     # via
     #   -r requirements.in
     #   alembic
