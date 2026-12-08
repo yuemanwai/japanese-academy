@@ -18,7 +18,8 @@ prometheus-flask-exporter
 alembic
 psycopg2-binary
 # Stay on 2.0.x until URI uses postgresql+psycopg2:// or psycopg v3 is adopted.
-sqlalchemy>=2.0.45,<2.1
+# >=2.0.59 patches GHSA-r8f3-r58r-x62g (SQL injection via compiler placeholders).
+sqlalchemy>=2.0.59,<2.1
 
 # ===== AUTHENTICATION & VALIDATION =====
 email-validator
